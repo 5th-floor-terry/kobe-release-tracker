@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d14">
+<meta name="description" content="Kobe Release Tracker — upcoming Nike Kobe sneaker drops, dates, prices, SKUs and release news.">
+<title>Kobe Release Tracker</title>
+<style>
+:root{--bg:#090d14;--panel:#111927;--panel2:#172235;--line:#273449;--text:#f4f7fb;--muted:#9ba9bd;--blue:#77b9ff;--gold:#f3c66b;--green:#70d6a1}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% -20%,#203552 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1120px;margin:auto;padding:0 20px}
+header{padding:30px 0 22px;border-bottom:1px solid var(--line)}.top{display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-weight:900;letter-spacing:.1em;font-size:clamp(1.15rem,3vw,1.8rem)}.brand span{color:var(--gold)}.live{font-size:.72rem;color:var(--green);border:1px solid #28664d;border-radius:99px;padding:5px 10px;white-space:nowrap}
+.hero{padding:42px 0 28px;display:grid;grid-template-columns:1.4fr .8fr;gap:25px;align-items:center}.eyebrow{color:var(--gold);font-size:.75rem;letter-spacing:.18em;font-weight:800}.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:.98;margin:10px 0 14px;letter-spacing:-.055em}.hero p{color:var(--muted);max-width:620px}.hero-card{background:linear-gradient(145deg,#1c2e48,#111927);border:1px solid var(--line);border-radius:20px;padding:24px;min-height:180px;display:flex;flex-direction:column;justify-content:space-between}.hero-card strong{font-size:2rem}.hero-card small{color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.toolbar input,.toolbar select{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:12px 14px;font:inherit}.toolbar input{flex:1;min-width:210px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:26px 0 14px}.section-head h2{margin:0;font-size:1.35rem}.muted{color:var(--muted);font-size:.85rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(180deg,var(--panel),#0f1622);border:1px solid var(--line);border-radius:16px;padding:17px;display:flex;flex-direction:column;min-height:230px}.card-top{display:flex;justify-content:space-between;gap:8px;align-items:center}.model{font-size:.72rem;color:var(--blue);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.status{font-size:.67rem;border-radius:99px;padding:4px 8px;background:#3a2d19;color:#ffd68a;max-width:58%;text-align:center}.card h3{font-size:1.08rem;line-height:1.25;margin:16px 0 10px}.date{font-size:1.15rem;font-weight:800;color:var(--gold)}.details{color:var(--muted);font-size:.84rem;margin:9px 0 16px}.details div{margin:3px 0}.card-foot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.82rem}
+.pill{background:var(--panel2);border:1px solid var(--line);padding:5px 9px;border-radius:8px;color:#d9e5f5}.empty{grid-column:1/-1;padding:30px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);text-align:center}
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.news-item{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:15px}.news-item h3{font-size:1rem;margin:6px 0}.news-item p{font-size:.83rem;color:var(--muted);margin:0}
+.note{margin:22px 0;background:#171e2a;border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--muted);font-size:.82rem}.refresh{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 12px;border-radius:9px;cursor:pointer}.refresh:hover{border-color:var(--blue)}
+footer{border-top:1px solid var(--line);margin-top:38px;padding:24px 0 40px;color:var(--muted);font-size:.8rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:30px}.grid{grid-template-columns:repeat(2,1fr)}.news{grid-template-columns:1fr}}
+@media(max-width:520px){.wrap{padding:0 14px}.grid{grid-template-columns:1fr}.top{align-items:flex-start}.hero-card{min-height:135px}}
+</style></head>
+<body>
+<header><div class="wrap top"><div class="brand">KOBE <span>RELEASE TRACKER</span></div><div class="live">● AUTO-UPDATE ENABLED</div></div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">THE BLACK MAMBA RELEASE WATCH</div><h1>Every drop.<br>One place.</h1><p>Track upcoming Nike Kobe releases, Protro colorways, retail prices, style codes and sneaker news. Release information is labeled by confidence — dates can change.</p></div><div class="hero-card"><small>NEXT LISTED RELEASE</small><strong id="nextDate">Loading…</strong><div id="nextName">Checking the calendar</div><small id="lastUpdated">Checking update status…</small></div></section>
+<div class="section-head"><div><h2>Upcoming releases</h2><div class="muted" id="count">Loading calendar…</div></div><button class="refresh" id="refresh">↻ Refresh now</button></div>
+<div class="toolbar"><input id="search" placeholder="Search model, colorway or SKU…"><select id="model"><option value="">All models</option><option>Kobe 4 Protro</option><option>Kobe 5 Protro</option><option>Kobe 6 Protro</option><option>Kobe 7 Protro</option><option>Kobe 8 Protro</option><option>Kobe 10 Protro</option></select><select id="status"><option value="">All confidence levels</option><option value="reported">Reported</option><option value="window">Seasonal window</option></select></div>
+<div class="grid" id="releases"><div class="empty">Loading release calendar…</div></div>
+<div class="section-head"><div><h2>Latest Kobe sneaker news</h2><div class="muted">Automatically collected headlines</div></div></div>
+<div class="news" id="news"><div class="empty">Loading news…</div></div>
+<div class="note"><strong>Release accuracy:</strong> “Reported” does not mean Nike-confirmed. Seasonal windows are approximate. Retail prices, dates, images and style codes may change. Always verify launch details with Nike SNKRS before buying. News headlines are automatically collected from public RSS search results and may include rumors.</div>
+</main>
+<footer><div class="wrap">Kobe Release Tracker · Independent fan-made tracker · Not affiliated with Nike or the Bryant family.<br>Calendar refreshes from the site's data files; news feed is refreshed daily when hosted with the included GitHub Actions workflow. <span id="footerUpdate"></span></div></footer>
+<script>
+let allReleases=[], newsItems=[];
+const $=id=>document.getElementById(id);
+function escapeHtml(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function prettyDate(r){return r.dateLabel||r.date||'Date TBA'}
+function render(){
+ const q=$('search').value.toLowerCase(), m=$('model').value, st=$('status').value;
+ const list=allReleases.filter(r=>(!m||r.model===m)&&(!q||[r.name,r.model,r.sku,r.color,r.status].join(' ').toLowerCase().includes(q))&&(!st||(st==='window'?/window|unconfirmed/i.test(r.status):!/window|unconfirmed/i.test(r.status))));
+ $('count').textContent=`${list.length} listed release${list.length===1?'':'s'} · sorted by expected date`;
+ $('releases').innerHTML=list.length?list.map(r=>`<article class="card"><div class="card-top"><span class="model">${escapeHtml(r.model)}</span><span class="status">${escapeHtml(r.status)}</span></div><h3>${escapeHtml(r.name)}</h3><div class="date">${escapeHtml(prettyDate(r))}</div><div class="details"><div>Color: ${escapeHtml(r.color||'TBA')}</div><div>Retail: ${escapeHtml(r.price||'TBA')} · SKU: ${escapeHtml(r.sku||'TBA')}</div></div><div class="card-foot"><span class="pill">${escapeHtml(r.sourceName||'Release report')}</span><a href="${escapeHtml(r.source||'https://www.nike.com/launch')}" target="_blank" rel="noopener">Source ↗</a></div></article>`).join(''):'<div class="empty">No releases match that search.</div>';
+}
+function renderNews(){
+ $('news').innerHTML=newsItems.length?newsItems.slice(0,12).map(n=>`<article class="news-item"><div class="muted">${escapeHtml(n.date||'Recent update')}</div><h3><a href="${escapeHtml(n.link||'#')}" target="_blank" rel="noopener">${escapeHtml(n.title)}</a></h3><p>${escapeHtml(n.source||'Kobe sneaker news')}</p></article>`).join(''):'<div class="empty">No news feed items yet. The daily updater will populate this section after deployment.</div>';
+}
+async function load(){
+ $('refresh').textContent='Refreshing…';
+ try{
+  const [r,n]=await Promise.all([fetch('./data/releases.json?'+Date.now()),fetch('./data/news.json?'+Date.now())]);
+  if(!r.ok)throw new Error('Could not load release calendar');
+  allReleases=await r.json(); const nd=n.ok?await n.json():{items:[]}; newsItems=nd.items||[];
+  allReleases.sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));
+  const next=allReleases.find(x=>x.date>new Date().toISOString().slice(0,10));
+  $('nextDate').textContent=next?prettyDate(next):'TBA'; $('nextName').textContent=next?next.name:'No future dates listed';
+  const stamp=nd.updatedAt?new Date(nd.updatedAt).toLocaleString():'Release calendar loaded';
+  $('lastUpdated').textContent='News feed updated: '+(nd.updatedAt?new Date(nd.updatedAt).toLocaleDateString():'awaiting first scheduled run');
+  $('footerUpdate').textContent=' Last checked: '+new Date().toLocaleString();
+  render();renderNews();
+ }catch(e){$('releases').innerHTML='<div class="empty">Could not load the calendar. Try refreshing the page.</div>';$('lastUpdated').textContent=e.message}
+ $('refresh').textContent='↻ Refresh now';
+}
+['search','model','status'].forEach(id=>$(id).addEventListener('input',render));
+$('refresh').addEventListener('click',load);
+load(); setInterval(load,15*60*1000);
+</script></body></html>

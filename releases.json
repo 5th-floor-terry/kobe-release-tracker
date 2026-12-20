@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Kobe 6 Protro \u201cCoals\u201d",
+    "model": "Kobe 6 Protro",
+    "date": "2026-12-25",
+    "dateLabel": "December 25, 2026",
+    "price": "$190",
+    "sku": "IO6261-001",
+    "color": "Black / Purple Venom / Venom Green",
+    "status": "Reported",
+    "source": "https://justfreshkicks.com/nike-kobe-release-dates/",
+    "sourceName": "JustFreshKicks"
+  },
+  {
+    "name": "Kobe 10 Protro Flyknit \u201cYear of the Goat\u201d",
+    "model": "Kobe 10 Protro",
+    "date": "2027-02-25",
+    "dateLabel": "February 25, 2027",
+    "price": "$210",
+    "sku": "IU7420-100",
+    "color": "White / Laser Red / Antique Bronze",
+    "status": "Reported \u2014 conflicting date info",
+    "source": "https://www.soleretriever.com/sneaker-release-dates/nike/kobe-10/nike-kobe-10-protro-flyknit-year-of-the-goat-iu7420-100",
+    "sourceName": "Sole Retriever"
+  },
+  {
+    "name": "Kobe 5 Protro \u201cPhiladelphia Eagles\u201d",
+    "model": "Kobe 5 Protro",
+    "date": "2027-01-16",
+    "dateLabel": "January 16, 2027",
+    "price": "$200",
+    "sku": "JF1792-300",
+    "color": "Pine Green / Stealth / Vast Grey",
+    "status": "Reported",
+    "source": "https://kicksundercost.com/news/nike-kobe-5-protro-philadelphia-eagles-release-2027",
+    "sourceName": "Kicks Under Cost"
+  },
+  {
+    "name": "Kobe 5 Protro \u201cMamba vs. Diamondback\u201d",
+    "model": "Kobe 5 Protro",
+    "date": "2027-02-13",
+    "dateLabel": "February 13, 2027",
+    "price": "$200",
+    "sku": "IU7424-001",
+    "color": "Black / Chile Red / Desert Khaki",
+    "status": "Reported",
+    "source": "https://www.sneakerfiles.com/nike-kobe-5-protro-mamba-vs-diamondback/",
+    "sourceName": "Sneaker Files"
+  },
+  {
+    "name": "Kobe 4 Protro \u201cAll-Star\u201d",
+    "model": "Kobe 4 Protro",
+    "date": "2027-02-20",
+    "dateLabel": "February 20, 2027",
+    "price": "$190",
+    "sku": "IU7481-600",
+    "color": "Varsity Red / White / Atomic Red",
+    "status": "Reported \u2014 dates vary by source",
+    "source": "https://justfreshkicks.com/nike-kobe-release-dates/",
+    "sourceName": "JustFreshKicks"
+  },
+  {
+    "name": "Kobe 10 Protro \u201cBlackout\u201d",
+    "model": "Kobe 10 Protro",
+    "date": "2027-03-01",
+    "dateLabel": "Spring 2027",
+    "price": "$200",
+    "sku": "JA5484-500",
+    "color": "Violet / Black / Volt",
+    "status": "Spring 2027 window; exact date unconfirmed",
+    "source": "https://justfreshkicks.com/nike-kobe-release-dates/",
+    "sourceName": "JustFreshKicks"
+  },
+  {
+    "name": "Kobe 8 Protro \u201cEaster\u201d",
+    "model": "Kobe 8 Protro",
+    "date": "2027-03-01",
+    "dateLabel": "Spring 2027",
+    "price": "$200",
+    "sku": "JA7323-300",
+    "color": "Fiberglass / Black / Court Purple",
+    "status": "Spring 2027 window; exact date unconfirmed",
+    "source": "https://justfreshkicks.com/nike-kobe-release-dates/",
+    "sourceName": "JustFreshKicks"
+  },
+  {
+    "name": "Kobe 5 Protro \u201cWhat The Rick\u201d",
+    "model": "Kobe 5 Protro",
+    "date": "2027-06-01",
+    "dateLabel": "Summer 2027",
+    "price": "$200",
+    "sku": "JA7364-800",
+    "color": "Total Orange / Black / Hyper Cobalt",
+    "status": "Summer 2027 window; exact date unconfirmed",
+    "source": "https://justfreshkicks.com/nike-kobe-release-dates/",
+    "sourceName": "JustFreshKicks"
+  },
+  {
+    "name": "Kobe 7 Protro \u201cHalo\u201d",
+    "model": "Kobe 7 Protro",
+    "date": "2027-08-23",
+    "dateLabel": "August 23, 2027",
+    "price": "TBD",
+    "sku": "TBD",
+    "color": "Triple White",
+    "status": "Reported \u2014 verify closer to launch",
+    "source": "https://justfreshkicks.com/nike-kobe-release-dates/",
+    "sourceName": "JustFreshKicks"
+  },
+  {
+    "name": "Kobe 7 Protro \u201cInvisibility Cloak\u201d",
+    "model": "Kobe 7 Protro",
+    "date": "2027-09-01",
+    "dateLabel": "Fall 2027",
+    "price": "TBD",
+    "sku": "TBD",
+    "color": "Black / Court Purple / Turquoise Blue",
+    "status": "Fall 2027 window; exact date unconfirmed",
+    "source": "https://www.soleretriever.com/sneaker-release-dates/nike/kobe",
+    "sourceName": "Sole Retriever"
+  }
+]
